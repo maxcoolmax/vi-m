@@ -16,7 +16,7 @@ jobs:
           java-version: "23"
 
       - name: Ekstrak ZIP
-        run: unzip -q ViMusic-0.1.3-fix.zip -d src
+        run: unzip -q "$(ls *.zip | head -n1)" -d src
 
       - name: Build
         working-directory: src/ViMusic-0.1.3
